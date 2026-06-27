@@ -1,0 +1,30 @@
+State Sequence:
+
+
+
+All Red
+   ↓
+N, S, NE, SW  → Green → Yellow
+   ↓
+All Red
+   ↓
+N, NW         → Green → Yellow
+   ↓
+All Red
+   ↓
+S, SE         → Green → Yellow
+   ↓
+All Red
+   ↓
+E, W, ES, WN  → Green → Yellow
+   ↓
+All Red
+   ↓
+E, EN         → Green → Yellow
+   ↓
+All Red
+   ↓
+W, WS         → Green → Yellow
+   ↓
+Repeat
+
